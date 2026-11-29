@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Datenschutz PJC-App</title>
+    <link rel="icon" href="logo.svg" type="image/svg+xml">
+    <link rel="icon" href="icon-32.png" sizes="32x32" type="image/png">
+    <link rel="apple-touch-icon" href="icon-192.png">
+    <style>
+        :root {
+            --gold: #ffc125;
+            --text: #e8e8e8;
+            --leise: #a0a0a0;
+            --bg: #0a0a0a;
+        }
+        * { box-sizing: border-box; }
+        body {
+            margin: 0;
+            font-family: 'Georgia', serif;
+            background: var(--bg);
+            color: var(--text);
+            line-height: 1.6;
+        }
+        header {
+            display: flex;
+            align-items: center;
+            gap: 14px;
+            padding: 16px;
+            border-bottom: 2px solid var(--gold);
+        }
+        header a { display: flex; align-items: center; gap: 14px; color: var(--gold); text-decoration: none; font-weight: bold; letter-spacing: 2px; }
+        header img { width: 44px; height: 44px; border-radius: 50%; border: 2px solid var(--gold); background: #000; }
+        main { max-width: 760px; margin: 0 auto; padding: 24px 16px 64px; }
+        h1 { color: var(--gold); font-weight: normal; margin-top: 8px; }
+        h2 { color: var(--gold); font-weight: normal; font-size: 1.25em; margin-top: 2em; }
+        a { color: var(--gold); }
+        .sprachen { color: var(--leise); }
+        .stand { color: var(--leise); font-size: 0.9em; }
+        hr { border: none; border-top: 1px solid #333; margin: 48px 0; }
+    </style>
+</head>
+<body>
+    <header>
+        <a href="index.html"><img src="logo.svg" alt="Premium Jazz Club Logo"><span>PREMIUM JAZZ CLUB</span></a>
+    </header>
+    <main>
+        <p class="sprachen">Deutsch · <a href="#en">English</a></p>
+
+        <h1>Datenschutzerklärung der PJC-App</h1>
+        <p class="stand">Stand: 29. November 2026</p>
+
+        <p>Die App «Premium Jazz Club» (Android und iOS) ist das Werkzeug des Bar-Personals im Premium Jazz Club Basel:
+        Musik-Player, Tonverteilung, Soundboard und Bluetooth im Club steuern. Sie spricht ausschliesslich mit dem
+        Server des Clubs. Es gibt keine Werbung, kein Tracking und keine Analyse-Dienste.</p>
+
+        <h2>Verantwortlich</h2>
+        <p>Premium Jazz Club Basel<br>Lyon-Strasse 14b<br>4053 Basel, Schweiz<br>
+        E-Mail: <a href="mailto:pjc@juroct.net">pjc@juroct.net</a></p>
+
+        <h2>Welche Daten die App bearbeitet</h2>
+        <ul>
+            <li><strong>Gerätename und Zugang:</strong> Beim Koppeln mit dem Club gibst du einen Namen ein. Der Server
+            speichert diesen Namen, deine Rolle und ein zufälliges Geräte-Token. Das Token liegt auf deinem Handy im
+            geschützten Speicher (Android-Keystore bzw. iOS-Schlüsselbund). Ein Admin kann den Zugang jederzeit widerrufen;
+            mit «Abmelden» löschst du ihn auf dem Handy.</li>
+            <li><strong>Bedienung:</strong> Was du in der App schaltest (z.&nbsp;B. Lautstärke, Titelwünsche, Downloads),
+            führt der Server des Clubs aus. Er kann dabei vermerken, von welchem gekoppelten Gerät ein Befehl kam.</li>
+            <li><strong>Technische Daten:</strong> Wie bei jeder Internetverbindung sieht der Server deine IP-Adresse
+            und den Zeitpunkt der Anfrage (Server-Protokolle).</li>
+            <li><strong>Kamera des Handys:</strong> nur zum Scannen des QR-Codes beim Koppeln. Die Erkennung läuft auf dem
+            Handy; es werden keine Bilder gespeichert oder übertragen.</li>
+            <li><strong>Kamera im Club:</strong> Personal mit besonderer Berechtigung kann in der App das Bild der
+            Überwachungskamera des Clubs sehen und Ausschnitte exportieren. Diese Aufnahmen entstehen im Club, nicht auf
+            deinem Handy; der Server bewahrt sie rund 7 Tage auf und protokolliert, wer einen Ausschnitt exportiert hat.
+            Exportierte Ausschnitte löscht er nach 30 Minuten.</li>
+        </ul>
+
+        <h2>Weitergabe</h2>
+        <p>Die Daten bleiben beim Club. Der Server läuft auf eigener Infrastruktur des Clubs bzw. seines technischen
+        Betreuers in der Schweiz. Suchen nach Musik (z.&nbsp;B. YouTube) stellt der Server selbst; dein Handy hat dabei
+        keinen direkten Kontakt mit diesen Diensten. Es werden keine Daten verkauft oder für Werbung genutzt.</p>
+
+        <h2>Demo-Modus</h2>
+        <p>«Demo ansehen» zeigt die App mit Beispieldaten, ganz ohne Verbindung zum Club. Dabei werden keine Daten
+        übertragen.</p>
+
+        <h2>Deine Rechte</h2>
+        <p>Du kannst Auskunft über deine Daten verlangen, ihre Berichtigung oder Löschung. Schreib dazu an
+        <a href="mailto:pjc@juroct.net">pjc@juroct.net</a>. Es gilt das Schweizer Datenschutzgesetz (DSG).</p>
+
+        <hr>
+
+        <h1 id="en">Privacy Policy – PJC App</h1>
+        <p class="stand">Last updated: 29 November 2026</p>
+
+        <p>The “Premium Jazz Club” app (Android and iOS) is the tool for the bar staff of Premium Jazz Club Basel to
+        control the music players, audio routing, soundboard and Bluetooth in the club. It communicates only with the
+        club's own server. There are no ads, no tracking and no analytics services.</p>
+
+        <h2>Controller</h2>
+        <p>Premium Jazz Club Basel, Lyon-Strasse 14b, 4053 Basel, Switzerland –
+        <a href="mailto:pjc@juroct.net">pjc@juroct.net</a></p>
+
+        <h2>Data the app processes</h2>
+        <ul>
+            <li><strong>Device name and access:</strong> When pairing with the club you enter a name. The server stores
+            this name, your role and a random device token. The token is kept in the phone's secure storage (Android
+            Keystore / iOS Keychain). An admin can revoke access at any time; “Abmelden” (sign out) deletes it from the phone.</li>
+            <li><strong>Usage:</strong> Commands you send (e.g. volume, song requests, downloads) are executed by the club
+            server, which may record which paired device sent them.</li>
+            <li><strong>Technical data:</strong> As with any internet connection, the server sees your IP address and the
+            time of the request (server logs).</li>
+            <li><strong>Phone camera:</strong> only used to scan the pairing QR code. Recognition happens on the phone; no
+            images are stored or transmitted.</li>
+            <li><strong>Club camera:</strong> staff with a special permission can view the club's security camera and export
+            clips in the app. These recordings are made in the club, not on your phone; the server keeps them for about
+            7 days and logs who exported a clip. Exported clips are deleted after 30 minutes.</li>
+        </ul>
+
+        <h2>Sharing</h2>
+        <p>Data stays with the club, on infrastructure operated by the club or its technical administrator in Switzerland.
+        Music searches (e.g. YouTube) are performed by the server; your phone does not contact these services directly.
+        No data is sold or used for advertising.</p>
+
+        <h2>Demo mode</h2>
+        <p>“Demo ansehen” shows the app with sample data without any connection to the club; no data is transmitted.</p>
+
+        <h2>Your rights</h2>
+        <p>You may request access to, correction or deletion of your data by writing to
+        <a href="mailto:pjc@juroct.net">pjc@juroct.net</a>. Swiss data protection law (FADP) applies.</p>
+    </main>
+</body>
+</html>
